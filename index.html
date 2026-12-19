@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>O Cidadão · Guia Prático de Controle Social e Ação Cívica</title>
+  <meta name="description" content="Descubra quem segura a caneta, confira documentos oficiais na sua cidade ou em Brasília e cobre pelos canais formais certos — sem partido e sem se expor.">
+  <meta name="theme-color" content="#060913">
+  <link rel="canonical" href="https://ocidadao.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="O Cidadão">
+  <meta property="og:url" content="https://ocidadao.netlify.app/">
+  <meta property="og:title" content="O Cidadão · Política sem torcida: fiscalize o poder na prática">
+  <meta property="og:description" content="Descubra quem segura a caneta, confira documentos oficiais na sua cidade ou em Brasília e cobre pelos canais formais certos — sem partido e sem se expor.">
+  <meta property="og:image" content="https://ocidadao.netlify.app/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="O Cidadão — Guia Prático de Controle Social e Ação Cívica (Apartidário, 27 Estados, Sem cadastro)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="O Cidadão · Política sem torcida: fiscalize o poder na prática">
+  <meta name="twitter:description" content="Guia prático e apartidário para fiscalizar sua cidade e Brasília com documentos oficiais e canais seguros.">
+  <meta name="twitter:image" content="https://ocidadao.netlify.app/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230fae6a'/%3E%3Cpath d='M32 14L50 32L32 50L14 32Z' fill='%2304140c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5.0.18/index.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.8/index.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head><body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo principal</a>
+  <div id="progress" aria-hidden="true"></div>
+
+ <header class="topbar">
+    <div class="topbar-in">
+      <button type="button" class="tb-btn" id="menuBtn" aria-label="Abrir índice" aria-expanded="false">☰</button>
+      <a class="brand" href="#inicio">
+        <span class="dot" aria-hidden="true">◆</span>
+        <span class="brand-txt">O Cidadão<small>Guia prático · apartidário</small></span>
+      </a>
+      <span class="mob-sec" id="mobSec" aria-hidden="true"></span>
+      <div class="tb-spacer"></div>
+      <div class="zoom-grp" role="group" aria-label="Tamanho da fonte">
+        <button type="button" data-z="15" aria-label="Diminuir fonte">A−</button>
+        <button type="button" data-z="16.5" class="on" aria-label="Fonte padrão">A</button>
+        <button type="button" data-z="18" aria-label="Aumentar fonte">A+</button>
+      </div>
+      <button type="button" class="tb-btn" id="tb-theme" aria-label="Alternar tema">🌙 <span class="hide-sm">Tema</span></button>
+      <button type="button" class="tb-btn" id="tb-print" aria-label="Imprimir">🖨 <span class="hide-sm">Imprimir</span></button>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript-bar">JavaScript desativado. O Teste da Caneta, Localizador Municipal, Portais, Gerador, Mapa do Poder, Quiz e Glossário precisam de JavaScript para funcionar.</div>
+  </noscript>
+
+  <div id="sheet"></div>
+  <aside class="drawer" id="drawer" aria-label="Índice móvel">
+    <div class="drawer-head">
+      <div class="toc-label" style="margin:0">Navegação</div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar índice">✕</button>
+    </div>
+    <div class="drawer-tools">
+      <span class="toc-label" style="margin:0">Fonte</span>
+      <div class="zoom-grp drawer-zoom" role="group" aria-label="Tamanho da fonte no celular">
+        <button type="button" data-z="15" aria-label="Diminuir fonte">A−</button>
+        <button type="button" data-z="16.5" class="on" aria-label="Fonte padrão">A</button>
+        <button type="button" data-z="18" aria-label="Aumentar fonte">A+</button>
+      </div>
+    </div>
+    <div id="drawerLinks"></div>
+  </aside>
+
+  <div class="wrap">
+    <div class="layout">
+      <nav class="toc" id="toc" aria-label="Índice do guia">
+        <div class="toc-label">Navegação</div>
+        <div class="grp">1 · Entender</div>
+        <a href="#inicio"><span class="k">00</span> Comece aqui</a>
+        <a href="#caneta"><span class="k">01</span> Teste da Caneta</a>
+        <a href="#local"><span class="k">02</span> Sua cidade (Localizador)</a>
+        <div class="grp">2 · Agir</div>
+        <a href="#portais"><span class="k">03</span> Checar o fato (Portais)</a>
+        <a href="#metodo"><span class="k">04</span> Segurança e canal</a>
+        <a href="#gerador"><span class="k">05</span> Gerador e dossiê</a>
+        <a href="#depois"><span class="k">06</span> Depois do protocolo</a>
+        <div class="grp">3 · Sustentar</div>
+        <a href="#continuidade"><span class="k">07</span> Grupo, plano e leis</a>
+        <div class="grp">4 · Referência</div>
+        <a href="#radar"><span class="k">08</span> Radar de Brasília</a>
+        <a href="#referencia"><span class="k">09</span> Quiz e glossário</a>
+      </nav>
+
+      <main id="conteudo">
+        <!-- ================= 00 · ABERTURA ================= -->
+        <section class="hero" id="inicio">
+          <span class="eyebrow">Guia apartidário · aprendizagem na prática</span>
+          <h1>Política sem torcida: aprenda a <em>fiscalizar o poder</em> na prática.</h1>
+          <p class="sub">Falta remédio no posto de saúde, uma obra parou ou uma lei afeta seu bolso? Você não precisa entender de orçamento para começar. Descubra <strong>quem segura a caneta</strong>, confira o registro oficial e cobre pelos canais certos — sem partido e sem se expor à toa.</p>
+
+          <div class="pact-strip" aria-label="Pacto de confiança e segurança">
+            <div><b class="ok">✓ O que este método exige:</b> evidência antes de adjetivo — número, data e link oficial, aplicados com o mesmo critério a qualquer governo ou partido.</div>
+            <div><b class="no">✕ O que ele não exige:</b> filiação partidária · formação jurídica · exposição do seu nome (há canais com sigilo legal e opção de atuação em grupo).</div>
+          </div>
+
+          <h2 class="entry-title">Por onde você quer começar agora?</h2>
+          <div class="entry" aria-label="Escolha sua situação">
+            <a class="entry-card" href="#caneta">
+              <span class="emode">Começar do zero · 2 minutos</span>
+              <span class="et">Quero entender quem decide o quê</span>
+              <span class="ed">Nunca acompanhei política de perto e quero aprender sem jargão quem responde por cada problema do dia a dia.</span>
+              <span class="er">Fazer o Teste da Caneta →</span>
+            </a>
+            <a class="entry-card" href="#portais">
+              <span class="emode">Já tenho um problema · passo a passo</span>
+              <span class="et">Quero checar o fato e cobrar com protocolo</span>
+              <span class="ed">Quero sair da discussão estéril, confirmar o documento oficial, escolher um canal seguro e gerar meu pedido formal.</span>
+              <span class="er">Checar o fato e ir ao Gerador →</span>
+            </a>
+            <a class="entry-card" href="#local">
+              <span class="emode">Foco local · sozinho ou em 2–3 pessoas</span>
+              <span class="et">Quero fiscalizar minha cidade ou agir em grupo</span>
+              <span class="ed">Quero achar os portais da minha prefeitura, Câmara Municipal e TCE, ou organizar um acompanhamento contínuo.</span>
+              <span class="er">Abrir Localizador da minha cidade →</span>
+            </a>
+          </div>
+
+          <div class="micro-nav">
+            <span>💡 Palavras com <span class="gt" data-g="jabuti">sublinhado tracejado</span> abrem explicação rápida</span>
+            <span>🔒 Tudo fica salvo apenas no seu navegador (sem cadastro)</span>
+          </div>
+        </section>
+
+        <!-- ================= 01 · TESTE DA CANETA ================= -->
+        <section id="caneta">
+          <span class="eyebrow g">01 · Primeiro passo prático</span>
+          <h2 class="sec">O Teste da Caneta: quem realmente assina?</h2>
+          <div class="oneline"><span class="oi">🖊️</span><span><b>Em uma frase:</b> antes de protestar ou protocolar, descubra quem tem competência legal sobre o ato — cobrar o alvo errado protege o responsável real.</span></div>
+
+          <div class="call info" style="margin-top:0">
+            <div class="ct">📌 Caso-guia que acompanha este guia</div>
+            <p>Imagine que <strong>a farmácia do posto de saúde do seu bairro está sem remédio básico há 3 meses</strong>. Ao longo das próximas seções, vamos seguir esse mesmo problema do começo ao fim: quem assina, onde conferir, como cobrar com proteção e o que fazer depois do protocolo.</p>
+          </div>
+
+          <div class="caneta">
+            <div>
+              <div class="scen" id="scenBox">
+                <div class="scen-top">
+                  <span class="sm" id="scenMeta">Caso 1 de 12</span>
+                  <span class="pill" id="scenEsfera">Municipal</span>
+                </div>
+                <div class="sq" id="scenQ">Carregando caso…</div>
+                <div class="opt-row" id="scenOpts"></div>
+                <div class="answer" id="scenAns" role="status" aria-live="polite"></div>
+              </div>
+              <div class="caneta-nav">
+                <button type="button" class="mini-btn" id="scenPrev">← Anterior</button>
+                <button type="button" class="mini-btn" id="scenNext">Próximo →</button>
+                <button type="button" class="mini-btn" id="scenRand">🎲 Aleatório</button>
+              </div>
+              <div class="dots" id="scenDots" aria-hidden="true"></div>
+              <p class="note" id="scenScore" aria-live="polite"></p>
+              <div class="micro-share" id="canetaShare" style="display:none">
+                <span>🎯 Boa! Já testou 3 casos.</span>
+                <button type="button" class="mini-btn" data-share-btn>Enviar guia para alguém do bairro</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>O filtro em 4 perguntas</h3>
+              <ol class="steps">
+                <li><strong>Quem editou o ato?</strong> Decreto, portaria e gestão de posto/escola: Executivo. Lei, emenda e relatório: Legislativo. Liminar e sentença: Judiciário.</li>
+                <li><strong>Quem pode revertê-lo?</strong> Só quem tem competência legal para alterar o ato recebe a cobrança útil.</li>
+                <li><strong>É dinheiro ou regra?</strong> Dinheiro parado é execução; regra alterada é texto normativo.</li>
+                <li><strong>É municipal, estadual ou federal?</strong> Em convênio e <span class="gt" data-g="emendapix">emenda Pix</span> a responsabilidade é compartilhada: cobre cada esfera com protocolos separados.</li>
+              </ol>
+              <div class="call danger" style="margin-bottom:0">
+                <div class="ct">🎭 O falso dilema mais comum</div>
+                <p>Culpar a União por falta de remédio no posto municipal, ou culpar só a prefeitura por uma obra federal parada sem checar o Transferegov.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="next-bridge">
+            <span><strong>No caso do posto sem remédio:</strong> quem segura a caneta é a Prefeitura (Secretaria Municipal de Saúde). Agora vamos localizar os canais oficiais da sua cidade.</span>
+            <a class="mini-btn" href="#local">Próximo: Sua cidade (Localizador) →</a>
+          </div>
+        </section>
+
+        <!-- ================= 02 · SUA CIDADE (VIRADA MUNICIPAL + LOCALIZADOR) ================= -->
+        <section id="local">
+          <span class="eyebrow v">02 · Da manchete à sua rua</span>
+          <h2 class="sec">Do Federal ao Municipal: onde seu pedido pesa mais</h2>
+          <div class="oneline"><span class="oi">🏘️</span><span><b>Em uma frase:</b> acompanhar Brasília importa para entender o país, mas na sua cidade um único protocolo bem documentado chega direto a quem executa o serviço.</span></div>
+
+          <div class="hook-quote">
+            <p><strong>A lógica institucional é a mesma — só muda o peso da sua voz.</strong></p>
+            <p>Acompanhar grandes debates nacionais é legítimo e necessário. Mas em Brasília sua cobrança disputa espaço com milhões; na prefeitura, na Câmara Municipal e no conselho do seu bairro, audiências públicas frequentemente têm cadeiras vazias — e <strong>um pedido formal via <span class="gt" data-g="esic">e-SIC</span> ou ouvidoria pesa mais do que centenas de comentários em rede social</strong>.</p>
+          </div>
+
+          <div class="card localizador" id="localizadorBox">
+            <span class="eyebrow v" style="margin-bottom:10px">Localizador cívico · 27 estados</span>
+            <h3>Encontre os canais oficiais da sua cidade em 10 segundos</h3>
+            <p style="font-size:.9rem">Informe sua cidade e estado uma única vez: o site monta os atalhos oficiais do seu município/UF e já preenche o Gerador de Cobrança automaticamente.</p>
+            <div class="loc-form">
+              <div class="field" style="margin:0;flex:2;min-width:200px">
+                <label class="lbl-t" for="locCidade">Sua cidade</label>
+                <input class="inp" id="locCidade" placeholder="Ex.: Campinas, Goiânia, Recife…">
+              </div>
+              <div class="field" style="margin:0;flex:1;min-width:140px">
+                <label class="lbl-t" for="locUf">Estado (UF)</label>
+                <select class="inp" id="locUf"></select>
+              </div>
+              <button type="button" class="btn btn-p" id="locBtn">Buscar canais →</button>
+            </div>
+            <div id="locOut" class="loc-out" style="display:none"></div>
+          </div>
+
+          <h3 class="sub-t">Tradução rápida: Brasília ↔ Sua Cidade</h3>
+          <div class="tbl-wrap">
+            <table class="tb">
+              <thead>
+                <tr>
+                  <th scope="col">Em Brasília (Federal)</th>
+                  <th scope="col">Na sua cidade (Municipal)</th>
+                  <th scope="col">Por que seu esforço rende mais aqui</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><b><span class="gt" data-g="loa">LOA e LDO</span> da União</b></td><td><b>LOA e LDO do Município</b></td><td>Audiências na Câmara Municipal costumam ter poucos participantes — uma pergunta técnica ganha peso imediato.</td></tr>
+                <tr><td><b><span class="gt" data-g="cmo">CMO</span> e Comissões</b></td><td><b>Comissão de Finanças da Câmara</b></td><td>O vereador relator é acessível por e-mail institucional, gabinete e sessão aberta.</td></tr>
+                <tr><td><b>Portal da Transparência / SIGA</b></td><td><b>Transparência da Prefeitura</b></td><td>Mostra se o recurso (inclusive <span class="gt" data-g="emendapix">emenda Pix</span>) virou medição de obra ou ficou parado.</td></tr>
+                <tr><td><b><span class="gt" data-g="falabr">Fala.BR</span> (LAI Federal)</b></td><td><b><span class="gt" data-g="esic">e-SIC</span> / Ouvidoria Municipal</b></td><td>Mesmo prazo legal da <span class="gt" data-g="lai">LAI</span> (20 + 10 dias) para exigir contratos, medições e filas de creche ou saúde.</td></tr>
+                <tr><td><b>TCU e MPF</b></td><td><b><span class="gt" data-g="tce">TCE / TCM</span> e <span class="gt" data-g="mpe">MPE</span></b></td><td>Fiscalizam diretamente prefeitos, licitações locais e a ponta dos serviços públicos.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="next-bridge">
+            <span><strong>No caso do posto sem remédio:</strong> com o portal da prefeitura localizado, o próximo passo é checar o registro oficial antes de escrever qualquer cobrança.</span>
+            <a class="mini-btn" href="#portais">Próximo: Checar o fato (Portais) →</a>
+          </div>
+        </section>
+
+        <!-- ================= 03 · CHECAR O FATO (PORTAIS E 1ª CHECAGEM) ================= -->
+        <section id="portais">
+          <span class="eyebrow g">03 · Evidência antes de cobrar</span>
+          <h2 class="sec">Checar o fato: portais oficiais e 1ª checagem</h2>
+          <div class="oneline"><span class="oi">🔗</span><span><b>Em uma frase:</b> antes de cobrar, abra a fonte oficial (.gov.br, .leg.br, .tc.br), confirme o dado e salve o link — sem prova, sua cobrança perde força.</span></div>
+
+          <div class="call info">
+            <div class="ct">🔎 Regra de ouro do orçamento (para entender o que você vai ver nos portais)</div>
+            <p><strong>Orçamento autorizado ≠ dinheiro gasto.</strong> A lei aprova um limite; a execução passa por <span class="gt" data-g="empenho">empenho</span> (reserva), <span class="gt" data-g="liquidacao">liquidação</span> (comprovação de entrega) e pagamento. No caso do posto de saúde, conferir se a compra de remédios foi apenas empenhada ou já paga mostra exatamente onde o processo travou.</p>
+          </div>
+
+          <div class="call">
+            <div class="ct">🧭 Navegue antes de precisar cobrar</div>
+            <p>Sempre que tiver 5 minutos livres, entre em um portal abaixo só por curiosidade — sem pressão para protocolar nada. Explorar os menus da prefeitura, da Câmara ou do Tribunal de Contas ajuda você a ganhar familiaridade com o papel de cada instituição e tira o receio da tela quando chegar a hora de agir.</p>
+          </div>
+
+          <div class="mission-zero" id="primeira-checagem">
+            <h3>⚡ Sua 1ª checagem em 3 minutos (escolha local ou federal)</h3>
+            <div class="grid g2" style="margin-top:12px">
+              <div class="card" style="padding:16px">
+                <span class="pill ok" style="margin-bottom:8px">Opção A · Sua cidade</span>
+                <p style="font-size:.86rem">Abra o <strong>Radar da Transparência (Atricon)</strong> ou o <strong>Localizador da Seção 02</strong>, entre no portal da sua prefeitura e consulte 1 contrato de saúde ou despesa do mês passado.</p>
+                <a class="mini-btn" href="https://radardatransparencia.atricon.org.br" target="_blank" rel="noopener">Abrir Radar Atricon ↗</a>
+              </div>
+              <div class="card" style="padding:16px">
+                <span class="pill" style="margin-bottom:8px">Opção B · Federal</span>
+                <p style="font-size:.86rem">Abra a <strong>lista de deputados da Câmara</strong>, filtre pelo seu estado, clique em qualquer nome e veja o gasto da <span class="gt" data-g="ceap">Cota Parlamentar</span> no mês passado.</p>
+                <a class="mini-btn" href="https://www.camara.leg.br/deputados" target="_blank" rel="noopener">Abrir Deputados ↗</a>
+              </div>
+            </div>
+            <div style="margin-top:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+              <button type="button" class="btn btn-p" id="checkDoneBtn">✓ Concluí minha 1ª checagem</button>
+              <span class="note" id="checkDoneMsg" style="margin:0"></span>
+            </div>
+          </div>
+
+          <div class="tool-bar">
+            <input class="inp" id="toolSearch" type="search" placeholder="Buscar portal ou tema (ex.: prefeitura, emendas, LAI, cota)…" aria-label="Buscar portal">
+            <select class="inp" id="toolSort" style="max-width:210px;flex:0 1 210px" aria-label="Ordenar portais">
+              <option value="rel">Ordenar: relevância</option>
+              <option value="az">Ordenar: A–Z</option>
+            </select>
+          </div>
+          <div class="fchips" id="toolTags" role="group" aria-label="Filtrar por tarefa"></div>
+          <div class="grid g3" id="toolGrid"></div>
+          <p class="note" id="toolEmpty" style="display:none">Nenhum portal encontrado para essa busca.</p>
+
+          <div class="next-bridge">
+            <span><strong>No caso do posto sem remédio:</strong> com o link do portal da prefeitura (ou a ausência de compra recente) anotado, escolha agora o nível de exposição seguro para cobrar.</span>
+            <a class="mini-btn" href="#metodo">Próximo: Segurança e escolha do canal →</a>
+          </div>
+        </section>
+
+        <!-- ================= 04 · SEGURANÇA E ESCOLHA DO CANAL ================= -->
+        <section id="metodo">
+          <span class="eyebrow">04 · Proteção antes da exposição</span>
+          <h2 class="sec">Segurança e escolha do canal certo</h2>
+          <div class="oneline"><span class="oi">🛡️</span><span><b>Em uma frase:</b> avalie seu risco pessoal primeiro e escolha o degrau de exposição adequado antes de redigir sua cobrança.</span></div>
+
+          <div class="call danger">
+            <div class="ct">🛡️ Avalie seu contexto antes de ir a público</div>
+            <p>Se você mora em cidade pequena, depende de serviço público, tem vínculo funcional ou teme retaliação local, priorize: <strong>(1)</strong> canais formais com protocolo e sigilo/reserva legal quando previstos em lei; <strong>(2)</strong> atuação coletiva por grupo de 2–3 pessoas, associação ou conselho municipal; <strong>(3)</strong> nunca publique acusações sem prova documental. Em risco concreto, procure a Defensoria Pública ou o Ministério Público.</p>
+          </div>
+
+          <details class="fold" style="margin-bottom:20px">
+            <summary>💡 Ver 3 exemplos práticos de como agir com proteção</summary>
+            <div class="fold-in">
+              <div class="grid g3">
+                <div class="card" style="padding:16px">
+                  <span class="pill ok" style="margin-bottom:8px">1 · Canal reservado</span>
+                  <h3 style="font-size:.94rem">Cidade pequena ou servidor(a)</h3>
+                  <p style="font-size:.82rem"><strong>Situação:</strong> o posto de saúde está sem remédios há 3 meses ou há indício de irregularidade em compra local, mas você teme retaliação.</p>
+                  <p style="font-size:.82rem;margin:0"><strong>Como agir:</strong> em vez de postar em rede social, protocole pedido no <strong>e-SIC / Fala.BR</strong> ou faça comunicação com <strong>sigilo de identidade</strong> na Ouvidoria do TCE/TCM ou do MP.</p>
+                </div>
+                <div class="card" style="padding:16px">
+                  <span class="pill warn" style="margin-bottom:8px">2 · Atuação em grupo</span>
+                  <h3 style="font-size:.94rem">Dependência direta do serviço</h3>
+                  <p style="font-size:.82rem"><strong>Situação:</strong> falta vaga na creche ou a obra da escola do bairro parou, e sua família depende daquela unidade.</p>
+                  <p style="font-size:.82rem;margin:0"><strong>Como agir:</strong> reúna <strong>2 ou 3 vizinhos</strong> ou leve o registro à <strong>associação de moradores</strong> ou ao <strong>Conselho Municipal</strong>. O pedido coletivo tem mais peso e dilui a exposição pessoal.</p>
+                </div>
+                <div class="card" style="padding:16px">
+                  <span class="pill now" style="margin-bottom:8px">3 · Prova documental</span>
+                  <h3 style="font-size:.94rem">Evitar risco jurídico</h3>
+                  <p style="font-size:.82rem"><strong>Situação:</strong> o asfalto novo cedeu em 30 dias e você suspeita de obra malfeita ou desvio.</p>
+                  <p style="font-size:.82rem;margin:0"><strong>Como agir:</strong> nunca acuse sem prova (<em>"fulano roubou"</em>). Salve o contrato com data/URL e pergunte: <em>"Houve laudo de recebimento e acionamento da garantia do contrato nº X?"</em></p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <h3 class="sub-t">Escada de cobrança — clique no degrau para abrir o Gerador já configurado</h3>
+          <div class="ladder-c">
+            <div class="lc">
+              <div class="lch"><span class="pill ok">Degrau 1 · Recomendado para começar</span><span class="lcn">Reservada: pedido LAI / e-SIC ou ouvidoria</span><span class="risk">Exposição baixa</span></div>
+              <p>Gera protocolo e <strong>prazo legal obrigatório de resposta</strong> (20 + 10 dias pela <span class="gt" data-g="lai">LAI</span>) sem exposição em redes sociais. Ideal para pedir estoque de remédios, contratos, medições e registrar omissões.</p>
+              <button type="button" class="mini-btn" data-gen-preset='{"nivel":"lai"}'>Abrir Gerador no Degrau 1 (LAI) →</button>
+            </div>
+            <div class="lc">
+              <div class="lch"><span class="pill warn">Degrau 2</span><span class="lcn">Formal: e-mail ao gabinete, secretaria ou audiência</span><span class="risk">Exposição média</span></div>
+              <p>Pergunta objetiva com fonte oficial e prazo sugerido de 15 dias úteis. Cria registro documental direto. Se não houver retorno, protocole no Degrau 1 (LAI/e-SIC) citando o e-mail — porque a LAI obriga resposta formal em lei.</p>
+              <button type="button" class="mini-btn" data-gen-preset='{"nivel":"mail"}'>Abrir Gerador no Degrau 2 (E-mail) →</button>
+            </div>
+            <div class="lc">
+              <div class="lch"><span class="pill now">Degrau 3</span><span class="lcn">Pública: manifestação aberta (Sanduíche de Fatos)</span><span class="risk">Exposição alta</span></div>
+              <p>Use somente após reunir prova documental e avaliar seu risco — preferencialmente com assinatura coletiva e citando protocolos anteriores.</p>
+              <button type="button" class="mini-btn" data-gen-preset='{"nivel":"pub"}'>Abrir Gerador no Degrau 3 (Público) →</button>
+            </div>
+          </div>
+
+          <details class="fold" style="margin-top:20px">
+            <summary>🧠 7 regras de simetria (blindagem contra polarização)</summary>
+            <div class="fold-in">
+              <div class="rules">
+                <div class="rule"><span class="rn">REGRA 1</span><b>Critique o ato, não a pessoa</b><span>Decisões e votos públicos são criticáveis; vida privada e família, não.</span></div>
+                <div class="rule"><span class="rn">REGRA 2</span><b>Teste do espelho</b><span>Aplique ao seu campo político a mesma régua usada contra adversários.</span></div>
+                <div class="rule"><span class="rn">REGRA 3</span><b>Duas fontes antes de repassar</b><span>Um documento oficial (.gov.br/.leg.br) ou duas fontes verificáveis.</span></div>
+                <div class="rule"><span class="rn">REGRA 4</span><b>Irregularidade ≠ escolha política</b><span>Suspeita de desvio vai ao TCE/TCU/MP; divergência política vai às urnas.</span></div>
+                <div class="rule"><span class="rn">REGRA 5</span><b>Não repasse sem abrir o link</b><span>Manchetes antigas circulam repetidamente fora de contexto.</span></div>
+                <div class="rule"><span class="rn">REGRA 6</span><b>Corrija em público, rápido</b><span>Retificar um erro fortalece sua credibilidade; escondê-lo a destrói.</span></div>
+                <div class="rule"><span class="rn">REGRA 7</span><b>Volte sempre ao dado</b><span>Se a conversa virou placar de torcida, traga de volta o número e o link.</span></div>
+              </div>
+            </div>
+          </details>
+
+          <div class="next-bridge">
+            <span><strong>No caso do posto sem remédio:</strong> começamos pelo Degrau 1 (pedido reservado via e-SIC). Vamos gerar o texto pronto agora.</span>
+            <a class="mini-btn" href="#gerador">Próximo: Gerador e dossiê →</a>
+          </div>
+        </section>
+
+        <!-- ================= 05 · GERADOR DE COBRANÇA E DOSSIÊ ================= -->
+        <section id="gerador">
+          <span class="eyebrow b">05 · Do fato ao protocolo</span>
+          <h2 class="sec">Gerador de cobrança e dossiê de 1 página</h2>
+          <div class="oneline"><span class="oi">✍️</span><span><b>Em uma frase:</b> escolha o nível de exposição, teste um exemplo preenchido ou coloque seus dados — apenas os campos úteis para o modelo escolhido aparecem.</span></div>
+
+          <div class="card" style="margin-bottom:18px">
+            <h3>Estrutura da cobrança: o “Sanduíche de Fatos”</h3>
+            <div class="grid g3" style="margin-top:10px">
+              <div class="call" style="margin:0"><div class="ct">1 · FATO</div><p>“Em [data], o portal [órgão] registrou [fato/valor/voto] ([link oficial]).”</p></div>
+              <div class="call warn" style="margin:0"><div class="ct">2 · IMPACTO</div><p>“Para o nosso bairro/município, isso significa [consequência concreta].”</p></div>
+              <div class="call info" style="margin:0"><div class="ct">3 · PERGUNTA</div><p>“Qual é a justificativa técnica e o prazo previsto para regularização?”</p></div>
+            </div>
+            <p class="note" style="margin-bottom:0"><strong>Antes de gerar:</strong> você já tem o link oficial ou o número do contrato/protocolo? Se ainda não, volte à <a href="#portais">Seção 03 (Portais)</a> ou teste um exemplo pronto abaixo.</p>
+          </div>
+
+          <div class="ex-bar">
+            <span class="lbl-t" style="margin:0">Travou nos colchetes? Carregue um exemplo pronto:</span>
+            <div class="ex-btns" id="genExamples"></div>
+          </div>
+
+          <div class="gen">
+            <div class="gen-form">
+              <div class="field">
+                <label class="lbl-t" for="selNivel">1 · Nível de exposição e modelo</label>
+                <select class="inp" id="selNivel">
+                  <option value="lai">Degrau 1 (Reservado) · Pedido LAI / e-SIC / Ouvidoria</option>
+                  <option value="tc">Degrau 1 (Reservado) · Representação ao Tribunal de Contas</option>
+                  <option value="mail">Degrau 2 (Formal) · E-mail a gabinete ou secretaria</option>
+                  <option value="cons">Degrau 2 (Formal) · Manifestação em consulta ou audiência</option>
+                  <option value="pub">Degrau 3 (Público) · Texto aberto (Sanduíche de Fatos)</option>
+                  <option value="dossie">Documento · Dossiê estruturado de 1 página</option>
+                </select>
+              </div>
+
+              <div class="field" id="wrapAlvo">
+                <span class="lbl-t" id="lbAlvo">2 · Destinatário</span>
+                <div class="seg" id="segAlvo" role="group" aria-labelledby="lbAlvo">
+                  <button type="button" class="on" data-v="mun">Prefeito / Vereador / Órgão Municipal</button>
+                  <button type="button" data-v="dep">Deputado(a) federal</button>
+                  <button type="button" data-v="sen">Senador(a)</button>
+                  <button type="button" data-v="rel">Relator(a)</button>
+                  <button type="button" data-v="exe">Órgão do Executivo</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="lbl-t" for="selPauta">3 · Tema / Pauta</label>
+                <select class="inp" id="selPauta"></select>
+              </div>
+
+              <div class="grid g2" style="gap:12px">
+                <div class="field"><label class="lbl-t" for="inMun">4 · Município</label><input class="inp" id="inMun" placeholder="Ex.: Campinas"></div>
+                <div class="field"><label class="lbl-t" for="inUf">UF</label><input class="inp" id="inUf" placeholder="Ex.: SP" maxlength="2" style="text-transform:uppercase"></div>
+              </div>
+
+              <div class="field"><label class="lbl-t" for="inMat">5 · Documento, contrato, PL ou emenda</label><input class="inp" id="inMat" placeholder="Ex.: UBS Centro · Contrato 142/2025 · PL 000/2026"></div>
+              <div class="field"><label class="lbl-t" for="inNome">6 · Seu nome ou coletivo</label><input class="inp" id="inNome" placeholder="Ex.: Maria S. / Moradores do Bairro X"></div>
+
+              <div class="field" id="wrapImpacto">
+                <label class="lbl-t" for="inImp">7 · Impacto observado no local (opcional)</label>
+                <input class="inp" id="inImp" placeholder="Ex.: Falta medicação básica há 3 meses na UBS">
+              </div>
+
+              <div class="field" id="wrapTom">
+                <span class="lbl-t" id="lbTom">8 · Tom da mensagem</span>
+                <div class="seg" id="segTom" role="group" aria-labelledby="lbTom">
+                  <button type="button" class="on" data-v="tecnico">Técnico e neutro</button>
+                  <button type="button" data-v="firme">Firme e direto</button>
+                  <button type="button" data-v="cordato">Cordato</button>
+                </div>
+              </div>
+
+              <div class="field" id="wrapExtras">
+                <span class="lbl-t">Opções do texto</span>
+                <label class="check" id="lbCkLink"><input type="checkbox" id="ckLink" checked> Incluir campo de link oficial</label>
+                <label class="check" id="lbCkValor"><input type="checkbox" id="ckValor"> Incluir valor em R$</label>
+                <label class="check" id="lbCkPrazo"><input type="checkbox" id="ckPrazo" checked> Incluir prazo de resposta</label>
+                <label class="check" id="lbCkDivul"><input type="checkbox" id="ckDivul"> Avisar que pedido e resposta poderão ser divulgados</label>
+              </div>
+
+              <div class="grid g2" style="gap:12px" id="wrapExtrasInputs">
+                <div class="field" id="wrapInLink"><label class="lbl-t" for="inLink">Link oficial (opcional)</label><input class="inp" id="inLink" placeholder="https://..."></div>
+                <div class="field" id="wrapInValor" style="display:none"><label class="lbl-t" for="inValor">Valor em R$ (opcional)</label><input class="inp" id="inValor" placeholder="Ex.: R$ 450.000,00"></div>
+              </div>
+
+              <button type="button" class="btn btn-p" id="genBtn" style="width:100%">⚡ Atualizar texto</button>
+              <p class="note">Gerado 100% no seu navegador. Nenhum dado pessoal é enviado a servidores.</p>
+            </div>
+
+            <div>
+              <div class="out">
+                <pre id="genOut" aria-live="polite"></pre>
+                <div class="charcount" id="genCount"></div>
+                <div class="out-acts">
+                  <button type="button" class="btn btn-p" id="copyGen">📋 Copiar texto</button>
+                  <a class="btn btn-g" id="waGen" href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+                  <button type="button" class="btn btn-g" id="genAgain">🎲 Outra variação</button>
+                </div>
+              </div>
+              <div class="call" style="margin-top:16px">
+                <div class="ct">✅ Conferência antes de enviar</div>
+                <p>Substituiu os colchetes <code>[...]</code>? Abriu e conferiu o link oficial? Protegeu seus dados pessoais (só informe CPF/endereço se o sistema oficial exigir)?</p>
+              </div>
+              <div class="micro-share" id="genShare" style="display:none">
+                <span>📋 Texto copiado! Quer convidar alguém para acompanhar junto?</span>
+                <button type="button" class="mini-btn" data-share-btn>Compartilhar guia</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="next-bridge">
+            <span><strong>No caso do posto sem remédio:</strong> você copiou o pedido e protocolou no e-SIC. O que acontece nos próximos 20 dias?</span>
+            <a class="mini-btn" href="#depois">Próximo: Depois do protocolo →</a>
+          </div>
+        </section>
+
+        <!-- ================= 06 · DEPOIS DO PROTOCOLO (NOVO!) ================= -->
+        <section id="depois">
+          <span class="eyebrow">06 · Fechando o ciclo</span>
+          <h2 class="sec">Depois do protocolo: a espera, o recurso e o resultado</h2>
+          <div class="oneline"><span class="oi">📬</span><span><b>Em uma frase:</b> protocolar é metade do caminho — o resultado costuma vir quando você acompanha o prazo de 20 dias e sabe exatamente qual passo dar com a resposta (ou com o silêncio).</span></div>
+
+          <div class="grid g3" style="margin-bottom:22px">
+            <div class="card">
+              <span class="pill ok" style="margin-bottom:8px">Cenário 1 · Respondeu</span>
+              <h3>Resposta completa ou com prazo</h3>
+              <p style="font-size:.85rem">Salve o PDF da resposta com o número do protocolo. Se o órgão informou uma data (ex.: <em>"nova remessa de medicamentos em 15 dias"</em>), marque no calendário para conferir se cumpriu.</p>
+            </div>
+            <div class="card">
+              <span class="pill warn" style="margin-bottom:8px">Cenário 2 · Resposta vaga</span>
+              <h3>Negou ou respondeu pela metade</h3>
+              <p style="font-size:.85rem">Na <span class="gt" data-g="lai">LAI</span>, você tem direito a <strong>recurso em 10 dias</strong> dentro do próprio sistema (e-SIC ou Fala.BR). Basta apontar qual pergunta ficou sem resposta ou qual documento faltou.</p>
+            </div>
+            <div class="card">
+              <span class="pill now" style="margin-bottom:8px">Cenário 3 · Silêncio</span>
+              <h3>Passou de 20 (+10) dias sem retorno</h3>
+              <p style="font-size:.85rem">O silêncio também é prova documental. Registre o recurso por omissão e leve o protocolo ao <strong>Conselho Municipal</strong>, ao <strong>TCE/TCM</strong>, ao <strong>MPE</strong> ou suba para o Degrau 2/3.</p>
+            </div>
+          </div>
+
+          <h3 class="sub-t">Como isso funciona na prática (exemplos ilustrativos)</h3>
+          <div class="grid g2">
+            <div class="card">
+              <span class="pill ok" style="margin-bottom:8px">Exemplo ilustrativo · Caso-guia</span>
+              <h3>Reposição de remédios no posto de saúde</h3>
+              <p style="font-size:.85rem">Três vizinhos protocolaram via e-SIC o pedido de estoque e ata de compra dos medicamentos em falta na UBS. No 18º dia, a Secretaria informou atraso na entrega do fornecedor e novo cronograma. O grupo levou a resposta oficial à reunião aberta do <strong>Conselho Municipal de Saúde</strong> — e acompanhou a reposição na semana seguinte.</p>
+            </div>
+            <div class="card">
+              <span class="pill warn" style="margin-bottom:8px">Exemplo ilustrativo · Educação</span>
+              <h3>Transparência na fila da creche</h3>
+              <p style="font-size:.85rem">Duas mães pediram via e-SIC a lista anonimizada da fila de espera da creche do bairro. A prefeitura respondeu de forma genérica; elas protocolaram o recurso da LAI citando a Lei 12.527/2011 e copiaram a Defensoria Pública. Em 10 dias, o município publicou a ordem da fila no portal.</p>
+            </div>
+          </div>
+
+          <div class="next-bridge">
+            <span><strong>Quer manter isso funcionando sem se esgotar sozinho?</strong> Veja como dividir tarefas com 2 ou 3 pessoas e guardar suas provas.</span>
+            <a class="mini-btn" href="#continuidade">Próximo: Grupo, plano e leis →</a>
+          </div>
+        </section>
+
+        <!-- ================= 07 · GRUPO, PLANO 30 DIAS E BASE LEGAL ================= -->
+        <section id="continuidade">
+          <span class="eyebrow">07 · Sustentar o acompanhamento</span>
+          <h2 class="sec">Atuação em grupo, plano de 30 dias e base legal</h2>
+          <div class="oneline"><span class="oi">🤝</span><span><b>Em uma frase:</b> fiscalizar sozinho cansa; reunir 2 ou 3 pessoas com tarefas simples, plano mensal e provas bem guardadas sustenta resultados.</span></div>
+
+          <div class="grid g2" style="margin-bottom:24px">
+            <div class="card">
+              <h3>Como organizar um grupo de 2 a 3 pessoas</h3>
+              <ol class="steps" style="margin-bottom:10px">
+                <li><strong>Alinhamento de 30 min:</strong> escolham 1 tema local por mês (posto, creche, obra ou Câmara Municipal) e combinem a regra apartidária.</li>
+                <li><strong>3 papéis rotativos:</strong> (1) quem consulta o portal e salva prints; (2) quem redige e protocola; (3) quem revisa dados e acompanha prazos.</li>
+                <li><strong>Identidade segura:</strong> decidam se assinam individualmente, como coletivo de moradores ou via associação/conselho municipal (<span class="gt" data-g="conselhos">Saúde, Educação, FUNDEB</span>).</li>
+              </ol>
+              <div class="call warn" style="margin:0"><div class="ct">🔐 Equilíbrio do grupo</div><p>Ninguém é obrigado a se expor em vídeo ou rede social. O trabalho de bastidor (planilha e protocolo) tem o mesmo valor.</p></div>
+            </div>
+
+            <div class="card">
+              <h3>Repositório de provas (para não perder evidências)</h3>
+              <ul style="font-size:.89rem">
+                <li>Salve prints com <strong>barra de endereço (URL) e data visíveis</strong>.</li>
+                <li>Baixe o PDF oficial (edital, ata, contrato, DOU): páginas governamentais podem sair do ar.</li>
+                <li>Padronize nomes: <code>2026-12_contrato142_prefeitura.pdf</code>.</li>
+                <li>Anote número de protocolo, data de envio e data-limite de resposta (20 dias pela LAI).</li>
+              </ul>
+              <div class="call danger" style="margin:0"><div class="ct">⚖️ Cuidado jurídico</div><p>Divulgar dado público com fonte oficial é exercício regular de direito; expor dado privado ou imputar crime sem prova pode gerar responsabilização. Este guia é educativo e não substitui orientação jurídica.</p></div>
+            </div>
+          </div>
+
+          <h3 class="sub-t">Plano de 30 dias — escolha de 1 a 3 frentes para o mês</h3>
+          <div class="plan-box">
+            <p style="font-size:.9rem">Escolha de <strong>1 a 3 dimensões</strong>. O gerador ordena automaticamente da maior relação <em>impacto − esforço</em> para a menor, evitando sobrecarga.</p>
+            <div class="dim-pick" id="dimPick" style="margin-top:12px"></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+              <button type="button" class="btn btn-p" id="planGen">⚡ Gerar plano de 30 dias</button>
+              <button type="button" class="btn btn-g" id="planCopy">📋 Copiar plano</button>
+              <button type="button" class="btn btn-g" id="planClear">↺ Limpar</button>
+            </div>
+            <div class="plan-out" id="planOut" style="display:none"><pre id="planTxt"></pre></div>
+          </div>
+
+          <details class="fold" style="margin-top:22px">
+            <summary>⚖️ Consultar base legal (CF/88, LAI, Lei 13.460, LOTCU) e órgãos de controle</summary>
+            <div class="fold-in">
+              <div class="grid g4" style="margin-bottom:16px">
+                <div class="card" style="padding:16px"><span class="pill">CF/88</span><h3 style="margin-top:8px;font-size:.94rem">Art. 5º, XXXIII e XXXIV</h3><p style="font-size:.82rem;margin:0">Direito de receber informações dos órgãos públicos e direito de petição, sem taxa.</p></div>
+                <div class="card" style="padding:16px"><span class="pill">Lei 12.527/2011</span><h3 style="margin-top:8px;font-size:.94rem">LAI</h3><p style="font-size:.82rem;margin:0">Prazo de 20 dias (+10 justificados), dispensa justificativa do pedido e garante recurso.</p></div>
+                <div class="card" style="padding:16px"><span class="pill">Lei 13.460/2017</span><h3 style="margin-top:8px;font-size:.94rem">Código do Usuário</h3><p style="font-size:.82rem;margin:0">Garante avaliação de serviços públicos, ouvidorias e conselhos de usuários.</p></div>
+                <div class="card" style="padding:16px"><span class="pill">Lei 8.443/1992</span><h3 style="margin-top:8px;font-size:.94rem">LOTCU (art. 53)</h3><p style="font-size:.82rem;margin:0">Legitimidade de qualquer cidadão ou associação para comunicar irregularidades ao TCU.</p></div>
+              </div>
+              <div class="grid g3">
+                <div class="card" style="padding:14px"><b>TCE / TCM e MPE</b><p style="font-size:.82rem;margin:6px 0 0">Fiscalizam prefeituras, câmaras municipais e verbas estaduais/municipais (use o Localizador na Seção 02).</p></div>
+                <div class="card" style="padding:14px"><b>TCU, CGU e MPF</b><p style="font-size:.82rem;margin:6px 0 0">Fiscalizam recursos federais, emendas, obras da União e integridade no Executivo federal.</p></div>
+                <div class="card" style="padding:14px"><b>Defensoria Pública</b><p style="font-size:.82rem;margin:6px 0 0">Orientação jurídica gratuita e tutela coletiva em direitos sociais (saúde, creche, moradia).</p></div>
+              </div>
+            </div>
+          </details>
+
+          <div class="next-bridge">
+            <span><strong>Quer acompanhar também o cenário nacional?</strong> Abaixo está a área de referência com Brasília, Quiz e Glossário.</span>
+            <a class="mini-btn" href="#radar">Ir para Referência: Radar de Brasília →</a>
+          </div>
+        </section>
+
+        <!-- ================= 08 · RADAR DE BRASÍLIA (REFERÊNCIA NACIONAL) ================= -->
+        <section id="radar">
+          <span class="eyebrow b">08 · Referência nacional (opcional)</span>
+          <h2 class="sec">Radar de Brasília: calendário, cenário 2027 e mapa do poder</h2>
+          <div class="oneline"><span class="oi">🏛️</span><span><b>Em uma frase:</b> consulte este painel quando quiser acompanhar o Congresso e o Orçamento Federal — entendendo quando as decisões acontecem e quem tem mais peso nas votações.</span></div>
+
+          <div class="now-strip">
+            <div class="count" id="countBox"></div>
+            <p style="font-size:.9rem;margin-bottom:6px" id="countTxt"></p>
+            <p class="note" style="margin:0" id="countSrc"></p>
+          </div>
+
+          <h3 class="sub-t">Marcos institucionais do ciclo 2026–2028</h3>
+          <div class="grid g2" id="nowGrid"></div>
+
+          <h3 class="sub-t" style="margin-top:28px">Indicadores verificados do cenário 2027</h3>
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-top"><span class="mini-lbl">Novo marco · ADPF 854</span><span class="selo v">vigente</span></div>
+              <span class="num-big">01/01/2026</span>
+              <span class="lbl"><span class="gt" data-g="emendapix">Emendas Pix</span> exigem plano de trabalho, objeto e finalidade no Transferegov.</span>
+              <span class="hint">Omissão de prestação de contas gera irregularidade documentável.</span>
+            </div>
+            <div class="stat">
+              <div class="stat-top"><span class="mini-lbl">Fechamento fiscal 2026</span><span class="selo v">oficial</span></div>
+              <span class="num-big">R$ 12,3 bi</span>
+              <span class="lbl"><span class="gt" data-g="contingenciamento">Contingenciamento</span> no 5º bimestre (nov/2026); bloqueio em R$ 304,3 mi.</span>
+              <span class="hint">Fonte: Relatório de Avaliação Bimestral (nov/2026).</span>
+            </div>
+            <div class="stat">
+              <div class="stat-top"><span class="mini-lbl">Salário mínimo 2027</span><span class="selo n">projeção</span></div>
+              <span class="num-big">R$ 1.741</span>
+              <span class="lbl">Projeção do <span class="gt" data-g="ploa">PLOA</span> 2027 (estimativa até R$ 1.744 via <span class="gt" data-g="bpc">INPC</span>/PIB). Vigente 2026: R$ 1.621.</span>
+              <span class="hint">Valor definitivo publicado por decreto presidencial.</span>
+            </div>
+            <div class="stat">
+              <div class="stat-top"><span class="mini-lbl">Posse · 58ª legislatura</span><span class="selo a">marco</span></div>
+              <span class="num-big">01/02/2027</span>
+              <span class="lbl">Posse dos deputados e senadores eleitos em out/2026 e eleição das Mesas Diretoras.</span>
+              <span class="hint">Até 31/01/2027 vigora a 57ª legislatura.</span>
+            </div>
+          </div>
+
+          <h3 class="sub-t" style="margin-top:28px">Mapa do poder: composição e papéis decisórios</h3>
+          <div class="pm-head">
+            <div class="seg" id="pmSeg" role="tablist" aria-label="Casa legislativa">
+              <button type="button" class="on" data-h="ele27" role="tab" aria-selected="true">Eleitos para 2027</button>
+              <button type="button" data-h="cam" role="tab" aria-selected="false">Câmara · dados ao vivo</button>
+              <button type="button" data-h="sen" role="tab" aria-selected="false">Senado · dados ao vivo</button>
+            </div>
+            <button type="button" class="mini-btn" id="pmReload">↻ Atualizar dados</button>
+          </div>
+
+          <div class="pm-grid">
+            <div class="card" style="padding:20px">
+              <h3 id="pmTitle">Carregando…</h3>
+              <p style="font-size:.84rem" id="pmSub"></p>
+              <div class="bars" id="barsBox"></div>
+              <div class="api-st" id="pmApi"></div>
+            </div>
+            <div class="pm-detail" id="pmDetail">
+              <span class="eyebrow b" style="margin-bottom:10px">Como cobrar na prática</span>
+              <h3>Quem decide de verdade</h3>
+              <p style="font-size:.86rem">Clique em uma bancada ao lado ou foque nos papéis decisórios abaixo (relator, presidente de comissão e líder).</p>
+              <div id="rolesBox"></div>
+            </div>
+          </div>
+
+          <h3 class="sub-t" style="margin-top:28px">O trilho da decisão — clique em cada etapa</h3>
+          <div class="pipe" id="pipeBox" role="tablist" aria-label="Etapas da decisão"></div>
+          <div class="pipe-out" id="pipeOut"></div>
+
+          <details class="fold" style="margin-top:20px">
+            <summary>📅 Ver linha do tempo 2026–2028 e limiares constitucionais (quóruns)</summary>
+            <div class="fold-in">
+              <div class="grid g2">
+                <div><div class="tl" id="tlBox"></div></div>
+                <div>
+                  <div class="tbl-wrap">
+                    <table class="tb">
+                      <thead><tr><th scope="col">Decisão</th><th scope="col">Câmara (513)</th><th scope="col">Senado (81)</th></tr></thead>
+                      <tbody>
+                        <tr><td><b>Lei ordinária</b> (maioria simples)</td><td>Maioria dos presentes (quórum 257)</td><td>Maioria dos presentes (quórum 41)</td></tr>
+                        <tr><td><b>Lei complementar</b> (maioria absoluta)</td><td>257</td><td>41</td></tr>
+                        <tr><td><b><span class="gt" data-g="pec">PEC</span></b> (3/5 em 2 turnos)</td><td>308</td><td>49</td></tr>
+                        <tr><td><b>Derrubada de veto</b> (sessão conjunta)</td><td>257</td><td>41</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- ================= 09 · QUIZ, GLOSSÁRIO E DÚVIDAS ================= -->
+        <section id="referencia">
+          <span class="eyebrow v">09 · Autoavaliação e referência</span>
+          <h2 class="sec">Teste de conhecimentos, glossário e dúvidas</h2>
+          <div class="oneline"><span class="oi">📖</span><span><b>Em uma frase:</b> teste seu domínio sobre canais municipais, segurança e orçamento, ou pesquise qualquer termo técnico em segundos.</span></div>
+
+          <div class="q-card"><div id="quizBox"></div></div>
+
+          <h3 class="sub-t" style="margin-top:32px">Glossário rápido (sem jargão)</h3>
+          <div class="tool-bar">
+            <input class="inp" id="glSearch" type="search" placeholder="Buscar termo (ex.: jabuti, e-SIC, LAI, empenho, ADPF 854, TCE)…" aria-label="Buscar no glossário">
+          </div>
+          <div class="gl" id="glGrid"></div>
+
+          <h3 class="sub-t" style="margin-top:32px">Perguntas frequentes</h3>
+          <div id="faqBox"></div>
+        </section>
+
+        <!-- ================= COMPARTILHAR ================= -->
+        <section id="compartilhar">
+          <div class="card" style="text-align:center;padding:30px 22px">
+            <span class="eyebrow g" style="margin-bottom:12px">◆ Multiplique</span>
+            <h2 class="sec" style="margin-bottom:8px">Controle social funciona melhor em rede</h2>
+            <p class="lead" style="margin:0 auto 8px;text-align:center">Envie este guia para 2 ou 3 pessoas do seu bairro, associação ou grupo.</p>
+            <div class="share" style="justify-content:center">
+              <button type="button" id="shCopy">🔗 Copiar link</button>
+              <a id="shWa" href="#" target="_blank" rel="noopener">💬 Enviar no WhatsApp</a>
+              <button type="button" id="shPrint">🖨 Imprimir / PDF</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-grid">
+        <div>
+          <div class="brand" style="margin-bottom:10px"><span class="dot" aria-hidden="true">◆</span><span>O Cidadão<small>Guia prático · apartidário</small></span></div>
+          <p>Material educativo de controle social, apartidário e de uso livre, mantendo a referência às fontes oficiais.</p>
+        </div>
+        <div>
+          <h4>Fontes primárias</h4>
+          <ul>
+            <li>Radar Atricon · Transferegov · Fala.BR</li>
+            <li>Portal da Transparência · SIGA Brasil</li>
+            <li>Câmara dos Deputados · Senado Federal</li>
+            <li>TCU · TCE/TCM · CGU · MPF/MPE</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Transparência editorial</h4>
+          <p>Dados e prazos mudam: <strong>confirme sempre na fonte oficial antes de publicar</strong>. Conteúdo educativo; não substitui orientação jurídica.</p>
+          <button type="button" class="mini-btn" id="openRev" style="margin-top:8px">O que mudou neste guia</button>
+        </div>
+      </div>
+      <div class="f-bot">
+        <span>O Cidadão · Guia Prático de Controle Social</span>
+        <span>Evidência antes de adjetivo · uso livre e apartidário.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="revModal" role="dialog" aria-modal="true" aria-labelledby="revTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-x" id="revClose" aria-label="Fechar">✕</button>
+      <span class="eyebrow g">Transparência editorial</span>
+      <h3 id="revTitle" style="font-size:1.25rem;margin-bottom:12px">O que mudou neste guia</h3>
+      <p style="font-size:.88rem"><strong>Foco na vida real e na sua cidade:</strong> incluímos o <em>Localizador Cívico</em> para os 27 estados, equilibramos os casos do <em>Teste da Caneta</em> e do <em>Quiz</em> com situações municipais cotidianas e adicionamos o passo a passo <em>Depois do protocolo</em>.</p>
+      <p style="font-size:.88rem"><strong>Jornada contínua:</strong> agora você confere o fato nos portais antes de escolher o canal seguro e gerar seu pedido, acompanhando um caso real do começo ao fim.</p>
+      <p style="font-size:.88rem;margin-bottom:0"><strong>Ferramentas conectadas:</strong> o Localizador, o Teste da Caneta e a Escada de Cobrança já preenchem automaticamente o Gerador, que também ganhou exemplos prontos e um modelo de Dossiê de 1 página.</p>
+    </div>
+  </div>
+
+  <button type="button" id="toTop" aria-label="Voltar ao topo">↑</button>
+  <div id="toast" role="status" aria-live="polite"><span id="toastIco" aria-hidden="true">✓</span><span id="toastMsg"></span></div>
+  <div id="gtip" role="tooltip"></div>
+</body>
+</html>
